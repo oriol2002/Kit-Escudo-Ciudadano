@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; worker-src 'self';"
+    />
+    <meta name="theme-color" content="#1b4965" />
+    <meta
+      name="description"
+      content="Herramienta ciudadana independiente, gratuita, sin registro y de ejecución local para autodefensa digital."
+    />
+    <title>Kit Escudo Ciudadano</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <p class="independent-notice" role="note">
+          Proyecto independiente y de código abierto (no gubernamental).
+        </p>
+        <div class="brand-row">
+          <img
+            src="./icons/icon.svg"
+            alt=""
+            class="brand-icon"
+            width="36"
+            height="36"
+          />
+          <div>
+            <h1 class="brand-title">Kit Escudo Ciudadano</h1>
+            <p class="brand-subtitle">
+              Autodefensa digital sencilla, gratuita y sin registro.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" class="container main-content">
+      <noscript>
+        <section class="card">
+          <h2>JavaScript necesario para ejecutar las utilidades locales</h2>
+          <p>
+            Esta herramienta funciona en tu navegador sin enviar datos a ningún
+            servidor. Activa JavaScript para usar el Protector de DNI y el
+            Verificador de enlaces.
+          </p>
+        </section>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          Licencia GPL-3.0 · Proyecto independiente y no gubernamental · Sin
+          rastreo ni backend propio · Indicador prudente: «Sin señales
+          conocidas de peligro».
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

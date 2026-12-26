@@ -1,0 +1,19 @@
+{
+  "name": "kit-escudo-ciudadano",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "description": "Herramienta ciudadana independiente, gratuita y de ejecución local para autodefensa digital en español.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test src/modules/dni-vault/dni-vault.test.ts src/modules/link-checker/analyzer.test.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^6.4.1"
+  }
+}

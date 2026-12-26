@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Icono de Kit Escudo Ciudadano">
+  <rect width="128" height="128" rx="24" fill="#f6f8fa" />
+  <path
+    d="M64 16L24 32v28c0 27.6 17.1 52.8 40 60 22.9-7.2 40-32.4 40-60V32L64 16z"
+    fill="#1b4965"
+  />
+  <path
+    d="M64 28L34 40v20c0 21.3 12.8 40.9 30 47.4 17.2-6.5 30-26.1 30-47.4V40L64 28z"
+    fill="#2c6e91"
+  />
+  <path
+    d="M57 74l-13-13 6-6 7 7 21-21 6 6-27 27z"
+    fill="#f6f8fa"
+  />
+</svg>

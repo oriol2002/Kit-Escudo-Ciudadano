@@ -1,0 +1,19 @@
+{
+  "name": "Kit Escudo Ciudadano",
+  "short_name": "Kit Escudo",
+  "description": "Herramienta ciudadana independiente de autodefensa digital, gratuita, sin registro y de ejecución local.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fa",
+  "theme_color": "#1b4965",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    }
+  ]
+}
