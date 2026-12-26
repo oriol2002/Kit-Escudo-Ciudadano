@@ -85,18 +85,23 @@ export function renderDnsGuideSection(): HTMLElement {
 
   const heading = document.createElement('h2');
   heading.id = 'dns-titulo';
-  heading.textContent = 'Guía de DNS cifrado (3 toques)';
+  heading.textContent = 'Protección extra opcional: DNS cifrado';
 
   const lead = document.createElement('p');
   lead.textContent =
-    'Cambiar el DNS por uno con filtro de malware ayuda a bloquear dominios engañosos antes de que carguen en tu móvil u ordenador. No requiere instalar apps y puedes revertirlo en cualquier momento.';
+    'Esto es un ajuste de «configurar una vez» (o para ponérselo tú a un familiar en 2 minutos). Bloquea dominios engañosos conocidos antes de que carguen y siempre puedes volver a Automático.';
+
+  const quickCopy = createCopyRow(
+    'Dirección rápida para Android',
+    PRIMARY_DNS_PROVIDER.hostnameDot
+  );
 
   const badge = document.createElement('p');
   badge.className = 'traffic-pill traffic-verde';
   badge.textContent =
-    'Verde — Defensa preventiva sin coste ni cuentas. Siempre reversible a automático.';
+    'Si ahora solo necesitas enviar un DNI o comprobar un enlace, salta a «Protector DNI» o «Enlaces y QR».';
 
-  introCard.append(heading, lead, badge);
+  introCard.append(heading, lead, quickCopy, badge);
 
   const guideCard = document.createElement('article');
   guideCard.className = 'card';
@@ -148,6 +153,29 @@ export function renderDnsGuideSection(): HTMLElement {
       olActivate.append(li);
     }
 
+    stepsContainer.append(title);
+
+    if (platform === 'ios') {
+      const profileBox = document.createElement('div');
+      profileBox.className = 'subcard';
+
+      const profileTitle = document.createElement('strong');
+      profileTitle.textContent = 'Opción más cómoda en iPhone/iPad (Wi-Fi y 4G/5G):';
+
+      const profileText = document.createElement('p');
+      profileText.textContent =
+        'Descarga este perfil de configuración estático (Cloudflare 1.1.1.2 sobre HTTPS) sin teclear ninguna IP. Después ve a Ajustes > Perfil descargado para activarlo. Al no estar firmado comercialmente, iOS te lo advertirá; puedes revisarlo o quitarlo en Ajustes > General > VPN y gestión de dispositivos.';
+
+      const downloadLink = document.createElement('a');
+      downloadLink.href = './cloudflare-dns.mobileconfig';
+      downloadLink.download = 'cloudflare-dns.mobileconfig';
+      downloadLink.className = 'btn btn-primary btn-small';
+      downloadLink.textContent = 'Descargar perfil para iPhone/iPad';
+
+      profileBox.append(profileTitle, profileText, downloadLink);
+      stepsContainer.append(profileBox);
+    }
+
     const tip = document.createElement('p');
     tip.className = 'tip-box';
     tip.textContent = `Consejo útil: ${guide.extraTip}`;
@@ -163,7 +191,7 @@ export function renderDnsGuideSection(): HTMLElement {
       olRevert.append(li);
     }
 
-    stepsContainer.append(title, olActivate, tip, revertTitle, olRevert);
+    stepsContainer.append(olActivate, tip, revertTitle, olRevert);
   }
 
   (Object.keys(buttons) as DevicePlatform[]).forEach((key) => {
@@ -181,14 +209,17 @@ export function renderDnsGuideSection(): HTMLElement {
   const providersCard = document.createElement('article');
   providersCard.className = 'card';
 
-  const provHeading = document.createElement('h2');
-  provHeading.textContent = 'Datos listos para copiar';
+  const details = document.createElement('details');
+  const summary = document.createElement('summary');
+  summary.className = 'details-summary';
+  summary.textContent = 'Ver todas las direcciones IP y alternativa (Quad9) — para técnicos';
 
-  providersCard.append(
-    provHeading,
+  details.append(
+    summary,
     renderProviderCard(PRIMARY_DNS_PROVIDER, false),
     renderProviderCard(ALTERNATIVE_DNS_PROVIDER, true)
   );
+  providersCard.append(details);
 
   section.append(introCard, guideCard, providersCard);
   return section;

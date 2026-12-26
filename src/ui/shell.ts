@@ -11,10 +11,10 @@ interface TabDefinition {
 }
 
 const TABS: TabDefinition[] = [
-  { id: 'dns', label: 'DNS cifrado' },
   { id: 'dni', label: 'Protector DNI' },
   { id: 'enlaces', label: 'Enlaces y QR' },
   { id: 'avisos', label: 'Avisos INCIBE' },
+  { id: 'dns', label: 'Extra: DNS' },
 ];
 
 export function mountAppShell(root: HTMLElement): void {
@@ -69,5 +69,5 @@ export function mountAppShell(root: HTMLElement): void {
 
   nav.setAttribute('role', 'tablist');
   root.append(nav, panelHost);
-  activateTab('dns');
+  activateTab('dni');
 }

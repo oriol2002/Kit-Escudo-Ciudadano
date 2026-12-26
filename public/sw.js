@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kit-escudo-v0.1.0';
+const CACHE_NAME = 'kit-escudo-v0.1.1';
 const PRECACHE_URLS = [
   './',
   './index.html',

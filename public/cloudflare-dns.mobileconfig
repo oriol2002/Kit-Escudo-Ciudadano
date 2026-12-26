@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>DNSSettings</key>
+      <dict>
+        <key>DNSProtocol</key>
+        <string>HTTPS</string>
+        <key>ServerURL</key>
+        <string>https://security.cloudflare-dns.com/dns-query</string>
+      </dict>
+      <key>PayloadDescription</key>
+      <string>Activa DNS cifrado sobre HTTPS con Cloudflare Malware Blocking (1.1.1.2).</string>
+      <key>PayloadDisplayName</key>
+      <string>DNS cifrado Cloudflare (bloqueo malware)</string>
+      <key>PayloadIdentifier</key>
+      <string>org.kitescudociudadano.dns.cloudflare.settings</string>
+      <key>PayloadType</key>
+      <string>com.apple.dnsSettings.managed</string>
+      <key>PayloadUUID</key>
+      <string>A1B2C3D4-5678-4E9F-9012-111111111112</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+    </dict>
+  </array>
+  <key>PayloadDescription</key>
+  <string>Perfil independiente y de código abierto (no gubernamental) para activar DNS cifrado de Cloudflare con bloqueo de malware en Wi-Fi y datos móviles. Reversible en Ajustes &gt; General &gt; VPN y gestión de dispositivos.</string>
+  <key>PayloadDisplayName</key>
+  <string>Kit Escudo - DNS cifrado (Cloudflare 1.1.1.2)</string>
+  <key>PayloadIdentifier</key>
+  <string>org.kitescudociudadano.dns.cloudflare</string>
+  <key>PayloadOrganization</key>
+  <string>Kit Escudo Ciudadano (independiente, no gubernamental)</string>
+  <key>PayloadRemovalDisallowed</key>
+  <false/>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadUUID</key>
+  <string>A1B2C3D4-5678-4E9F-9012-000000001112</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+</dict>
+</plist>

@@ -480,6 +480,12 @@ body {
   color: var(--text-secondary);
 }
 
+.details-summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
 .feedback-msg {
   font-size: 0.9rem;
   font-weight: 600;
