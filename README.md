@@ -6,7 +6,7 @@
 
 ## Para ciudadanos: qué es y cómo te protege
 
-**Kit Escudo Ciudadano** es una caja de herramientas gratuita de autodefensa digital pensada para usarse en español, sin registro y con calma. Todo funciona dentro de tu propio navegador o en tu equipo: no hay cuentas, no hay servidores propios que recojan tus datos y no se instala nada oculto.
+**Kit Escudo Ciudadano** es una caja de herramientas gratuita de autodefensa digital pensada para usarse, sin registro y con calma. Todo funciona dentro de tu propio navegador o en tu equipo: no hay cuentas, no hay servidores propios que recojan tus datos y no se instala nada oculto.
 
 ### Qué incluirá la versión V1
 
